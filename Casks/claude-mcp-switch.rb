@@ -1,8 +1,8 @@
 cask "claude-mcp-switch" do
-  version "1.1.1"
-  sha256 "725ee7e8f9791c74d7cbfe675e5e6d468b1bd887aa20ae93ea3be72535355e10"
+  version "1.2.0"
+  sha256 "7ad5dfa3a5b760ac690cd18d24ca6db8f424beb47de249fe35663be3da6cb3f1"
 
-  url "https://github.com/inspectr-hq/claude-mcp-switch/releases/download/v1.1.1/ClaudeMcpSwitch-1.1.1.dmg"
+  url "https://github.com/inspectr-hq/claude-mcp-switch/releases/download/v1.2.0/ClaudeMcpSwitch-1.2.0.dmg"
   name "Claude MCP Switch"
   desc "macOS menu bar app for managing Claude Desktop MCP servers"
   homepage "https://github.com/inspectr-hq/claude-mcp-switch"
