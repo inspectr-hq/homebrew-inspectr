@@ -5,20 +5,20 @@
 class Inspectr < Formula
   desc "Inspectr – Simplifying API and Webhook debugging!"
   homepage "https://github.com/inspectr-hq/inspectr"
-  version "1.9.3"
+  version "2.0.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/inspectr-hq/inspectr/releases/download/v1.9.3/inspectr_1.9.3_darwin_amd64.tar.gz"
-      sha256 "c2192013825b28217fb5d491b81c20fba749c119f24330421016b471b64ce4b3"
+      url "https://github.com/inspectr-hq/inspectr/releases/download/v2.0.0/inspectr_2.0.0_darwin_amd64.tar.gz"
+      sha256 "74fcc500cf03304993e50330376795b21648d8f0d5e47d65d8c368fa036d2690"
 
       def install
         bin.install "inspectr"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/inspectr-hq/inspectr/releases/download/v1.9.3/inspectr_1.9.3_darwin_arm64.tar.gz"
-      sha256 "ad9d2c3a83f71251257829f424f0c7ea4bf74cd8c4360b39d951cb2291e37655"
+      url "https://github.com/inspectr-hq/inspectr/releases/download/v2.0.0/inspectr_2.0.0_darwin_arm64.tar.gz"
+      sha256 "7538bf2536169e3401cec35cd66c00116376bc8ad48aa873d2d49eea3e314426"
 
       def install
         bin.install "inspectr"
@@ -28,15 +28,15 @@ class Inspectr < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/inspectr-hq/inspectr/releases/download/v1.9.3/inspectr_1.9.3_linux_amd64.tar.gz"
-      sha256 "e67b528ccb272318f397a2dd9086eb8b41ebc20605b811bcd71dd8eee42d254f"
+      url "https://github.com/inspectr-hq/inspectr/releases/download/v2.0.0/inspectr_2.0.0_linux_amd64.tar.gz"
+      sha256 "53f52279aca5ff00f723f733fa6bd7c84c9184c9f772542575061f761f36dba8"
       def install
         bin.install "inspectr"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/inspectr-hq/inspectr/releases/download/v1.9.3/inspectr_1.9.3_linux_arm64.tar.gz"
-      sha256 "56234a8467589b32fca7dbea19c8523d093156b3e39efb1dc5eaf290c81df8d7"
+      url "https://github.com/inspectr-hq/inspectr/releases/download/v2.0.0/inspectr_2.0.0_linux_arm64.tar.gz"
+      sha256 "691b7e93e311d58f0b7df6f6898551175361312febc9cad2a7739f0aba3f54d9"
       def install
         bin.install "inspectr"
       end
